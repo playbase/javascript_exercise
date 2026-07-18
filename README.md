@@ -1,2 +1,2 @@
 # javascript_exercise
-Javascript Exercise for Learning
+Javascript Exercise for Learning 2026
